@@ -53,6 +53,9 @@ export default function SongPage({
 }) {
   return (
     <main className="mx-auto w-full max-w-2xl px-6 py-16">
+      <Link href="/" className="font-medium hover:underline">
+        Back to search
+      </Link>
       <h1 className="text-4xl font-bold">Similar songs</h1>
 
       <Suspense fallback={<p className="mt-8">Loading...</p>}>
