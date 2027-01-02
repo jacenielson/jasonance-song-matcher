@@ -1,5 +1,7 @@
 import { Suspense } from "react";
+import AddButton from "@/components/AddButton";
 import Link from "next/link";
+
 type SimilarSong = {
   recording_mbid: string;
   recording_name: string;
@@ -38,6 +40,7 @@ async function SongDetails({ params }: { params: Promise<{ mbid: string }> }) {
             <p className="text-sm text-zinc-500">
               {song.artist_credit_name} · {song.release_name}
             </p>
+            <AddButton song={song} />
           </li>
         ))}
       </ul>
